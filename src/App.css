@@ -1,0 +1,68 @@
+body {
+    margin: 0;
+    padding: 10px;
+}
+
+#gameBoard {
+    display: grid;
+    grid-template-rows: 10vw 1fr;
+    gap: 30px;
+}
+
+#singleImg:hover {
+        box-shadow: 0 0 3px 4px gray;
+    }
+
+#imageHolder {
+        display: grid;
+        grid-template-columns: auto;
+        grid-template-rows: repeat(12, auto);
+        gap: 60px;
+        justify-items: center;
+        align-items: center;
+    }
+
+     #singleImg {
+        border: 2px solid black;
+        display: grid;
+        grid-template-rows: auto 5vh;
+        justify-items: center;
+        align-items: center;
+    }
+
+    img {
+        width: 100%;
+    }
+@media (min-width : 1024px) {
+
+    #gameBoard {
+        display: grid;
+        grid-template-columns: 10vw 1fr;
+    }
+
+    #imageHolder {
+        display: grid;
+        grid-template-columns: auto auto auto auto;
+        gap: 10px;
+        justify-content: center;
+        align-items: start;
+    }
+
+    #singleImg {
+        height: 100%;
+        width: 18vw;
+        border: 2px solid black;
+        display: grid;
+        grid-template-rows: auto 5vh;
+        justify-items: center;
+        align-items: center;
+    }
+
+    img {
+        width: 100%;
+    }
+
+    #singleImg:hover {
+        box-shadow: 0 0 3px 4px gray;
+    }
+}
